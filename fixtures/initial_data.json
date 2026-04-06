@@ -1,0 +1,37 @@
+[
+  {
+    "model": "accounts.user",
+    "pk": 1,
+    "fields": {"username": "admin", "password": "pbkdf2_sha256$...hashed...", "role": "admin", "is_staff": true, "is_superuser": true}
+  },
+  {
+    "model": "accounts.user",
+    "pk": 2,
+    "fields": {"username": "instructor1", "password": "pbkdf2_sha256$...hashed...", "role": "instructor"}
+  },
+  {
+    "model": "accounts.user",
+    "pk": 3,
+    "fields": {"username": "student1", "password": "pbkdf2_sha256$...hashed...", "role": "student"}
+  },
+  {
+    "model": "courses.category",
+    "pk": 1,
+    "fields": {"name": "Programming", "parent": null}
+  },
+  {
+    "model": "courses.course",
+    "pk": 1,
+    "fields": {"title": "Django Basics", "instructor": 2, "category": 1, "description": "Belajar Django"}
+  },
+  {
+    "model": "courses.lesson",
+    "pk": 1,
+    "fields": {"course": 1, "title": "Introduction", "order": 1}
+  },
+  {
+    "model": "courses.lesson",
+    "pk": 2,
+    "fields": {"course": 1, "title": "Models & Admin", "order": 2}
+  }
+]
